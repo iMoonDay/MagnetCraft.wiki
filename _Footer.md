@@ -1,0 +1,1 @@
+[English Wiki](https://github.com/iMoonDay/MagnetCraft/wiki/English)
